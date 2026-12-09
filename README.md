@@ -1,5 +1,7 @@
 # To Do List
 
+**[Live Website](https://to-do-list-puce-sigma-78.vercel.app/)**
+
 A lightweight and responsive task management web application
 built with HTML, CSS, and vanilla JavaScript.
 
@@ -89,13 +91,17 @@ As of December 9, 2026:
 
 | Verification                          | Result              |
 | ------------------------------------- | ------------------- |
-| Accumulated passed checks             | 107                 |
+| Accumulated passed checks | 140 |
 | Original baseline issues resolved     | 8/8                 |
 | Security and persistence verification | 25/25               |
 | Responsive verification               | Six viewport widths |
 | Automated accessibility violations    | 0 after correction  |
 | Final performance verification        | 10/10               |
-| Pre-deployment audit                  | 5/5                 |
+| Pre-deployment audit | 5/5 |
+| Repository preparation | 10/10 |
+| Git release verification | 10/10 |
+| Production source integrity | 3/3 |
+| Production browser verification | 10/10 |
 
 Responsive testing covered widths of 320, 390, 600, 768,
 1024, and 1440 pixels.
@@ -105,7 +111,7 @@ and 1440px using axe-core.
 
 The accumulated count includes static checks, browser tests,
 regression checks, and pre-deployment verification.
-It does not represent 107 unique automated test cases.
+It does not represent 140 unique automated test cases.
 
 Testing was conducted using Playwright, Chromium, axe-core,
 and local verification scripts.
@@ -153,8 +159,11 @@ The application is configured for static hosting on Vercel.
 - Output directory: Project root.
 - Environment variables: Not required.
 
-The production URL will be documented after deployment
-and verification.
+Production URL: https://to-do-list-puce-sigma-78.vercel.app/
+
+The application has been deployed to Vercel and verified through public HTTPS access, production source integrity checks, and isolated browser smoke testing.
+
+All three production application files matched the verified GitHub application release.
 
 ## Limitations
 
