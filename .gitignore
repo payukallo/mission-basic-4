@@ -1,0 +1,29 @@
+# Environment and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account.json
+id_rsa
+id_ed25519
+
+# Vercel local configuration
+.vercel/
+
+# Dependencies and generated files
+node_modules/
+dist/
+coverage/
+
+# Logs
+*.log
+
+# Local editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp

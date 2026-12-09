@@ -47,7 +47,7 @@ h1 {
   text-align: center;
 }
 
-#time {
+.task-time {
   font-size: 16px;
 }
 
@@ -210,7 +210,7 @@ button {
     text-align: right;
   }
 
-  #time {
+  .task-time {
     font-size: 12px;
     width: 50px;
   }
@@ -257,5 +257,243 @@ button {
 
   .task {
     align-items: flex-start;
+  }
+}
+
+/* ========================================
+   RESPONSIVE & ACCESSIBILITY IMPROVEMENTS
+======================================== */
+
+.container,
+.header,
+.head,
+.profile,
+.profile-info,
+.time,
+.task-form,
+.todo-section,
+.done-section,
+.section-header,
+.task,
+.task-info,
+.task-time {
+  min-width: 0;
+}
+
+.container,
+.task-form,
+.todo-section,
+.done-section {
+  max-width: 100%;
+}
+
+.head {
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.profile-info p,
+.time p,
+.task-title,
+.task-time,
+.task-priority {
+  overflow-wrap: anywhere;
+}
+
+.task-info {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.task-title {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.task-time {
+  flex: 0 1 150px;
+  min-width: 0;
+  max-width: 150px;
+  width: auto;
+
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.task-checkbox {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+
+  cursor: pointer;
+  accent-color: #181818;
+}
+
+button,
+select {
+  max-width: 100%;
+  min-height: 44px;
+  height: auto;
+
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.task-delete {
+  flex: 0 0 auto;
+
+  width: 100px;
+  min-width: 0;
+}
+
+.section-header {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+textarea {
+  display: block;
+
+  width: 100%;
+  max-width: 100%;
+
+  overflow-wrap: anywhere;
+  font-family: inherit;
+}
+
+.priority-low {
+  color: #166534;
+}
+
+.priority-medium {
+  color: #92400e;
+}
+
+.priority-high {
+  color: #b91c1c;
+}
+
+.done-section .task-title {
+  color: #525252;
+}
+
+button:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+.task-checkbox:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 3px;
+}
+
+#appStatus:not([hidden]) {
+  margin-bottom: 20px;
+  padding: 14px 16px;
+
+  background: #fffbeb;
+  color: #78350f;
+
+  border: 1px solid #d97706;
+  border-radius: 10px;
+
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+  .task {
+    display: grid;
+
+    grid-template-columns: 24px minmax(0, 1fr) auto;
+
+    align-items: start;
+    gap: 12px;
+
+    padding: 14px;
+  }
+
+  .task-checkbox {
+    grid-column: 1;
+    grid-row: 1;
+
+    margin-top: 2px;
+  }
+
+  .task-info {
+    grid-column: 2 / -1;
+    grid-row: 1;
+
+    width: 100%;
+  }
+
+  .task-time {
+    grid-column: 2;
+    grid-row: 2;
+
+    align-self: center;
+
+    width: auto;
+    max-width: none;
+
+    font-size: 12px;
+  }
+
+  #todoList .task-delete,
+  #doneList .task-delete {
+    grid-column: 3;
+    grid-row: 2;
+
+    width: 76px;
+    min-height: 44px;
+
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: calc(100% - 24px);
+    margin: 16px auto;
+  }
+
+  .header,
+  .task-form,
+  .todo-section,
+  .done-section {
+    padding: 16px;
+  }
+
+  .head {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .time {
+    text-align: left;
+  }
+
+  .task {
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .task-title {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .task-priority {
+    font-size: 12px;
+  }
+
+  .task-form button,
+  .task-form select {
+    width: 100%;
+  }
+
+  #deleteAll {
+    width: 110px;
+    min-height: 44px;
   }
 }

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -25,13 +25,17 @@
         </div>
       </header>
 
+      <p id="appStatus" role="status" hidden></p>
       <section class="task-form">
         <h2>Tambah Task</h2>
         <form id="taskForm">
           <label for="taskInput"> Tulis Task </label>
-          <textarea id="taskInput" placeholder=
-          "Ketik tugas yang ingin di kerjakan."
-            required></textarea>
+          <textarea
+            id="taskInput"
+            maxlength="500"
+            placeholder="Ketik tugas yang ingin di kerjakan."
+            required
+          ></textarea>
 
           <div class="select">
             <label for="priority">Level Prioritas</label>
@@ -48,7 +52,7 @@
       <section class="todo-section">
         <div class="section-header">
           <h2>TO DO</h2>
-          <button id="deleteAll">Delete All</button>
+          <button type="button" id="deleteAll">Delete All</button>
         </div>
         <div id="todoList"></div>
       </section>
